@@ -6,7 +6,7 @@
 
 ## 🌟 Live Demo
 
-Visit the live portfolio: [Deploy using the Publish Tab]
+Visit the live portfolio: [Deploy using the Publish Tab] to
 
 ---
 
